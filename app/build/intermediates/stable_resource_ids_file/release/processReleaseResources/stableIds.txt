@@ -1,0 +1,2 @@
+de.federschrift.app:style/AppTheme = 0x7f020000
+de.federschrift.app:mipmap/ic_launcher = 0x7f010000

@@ -1,0 +1,7 @@
+de.federschrift.app-pngs-0 C:\Users\jonas\Downloads\Federschrift-Android\app\build\generated\res\pngs\debug
+de.federschrift.app-resValues-1 C:\Users\jonas\Downloads\Federschrift-Android\app\build\generated\res\resValues\debug
+de.federschrift.app-packageDebugResources-2 C:\Users\jonas\Downloads\Federschrift-Android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+de.federschrift.app-packageDebugResources-3 C:\Users\jonas\Downloads\Federschrift-Android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+de.federschrift.app-debug-4 C:\Users\jonas\Downloads\Federschrift-Android\app\build\intermediates\merged_res\debug\mergeDebugResources
+de.federschrift.app-debug-5 C:\Users\jonas\Downloads\Federschrift-Android\app\src\debug\res
+de.federschrift.app-main-6 C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\res

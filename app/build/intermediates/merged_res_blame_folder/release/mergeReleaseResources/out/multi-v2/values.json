@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "de.federschrift.app-mergeReleaseResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\jonas\\Downloads\\Federschrift-Android\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "338"
+                    }
+                }
+            ]
+        }
+    ]
+}

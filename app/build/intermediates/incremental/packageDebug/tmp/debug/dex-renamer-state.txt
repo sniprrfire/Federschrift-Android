@@ -1,0 +1,7 @@
+#Mon Dec 14 16:29:50 CET 2026
+base.0=C\:\\Users\\jonas\\Downloads\\Federschrift-Android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.1=C\:\\Users\\jonas\\Downloads\\Federschrift-Android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\13\\classes.dex
+path.0=0/classes.dex
+path.1=13/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

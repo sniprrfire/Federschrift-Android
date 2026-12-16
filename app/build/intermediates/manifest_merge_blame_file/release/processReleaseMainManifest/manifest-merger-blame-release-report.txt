@@ -1,0 +1,66 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="de.federschrift.app"
+4    android:versionCode="2"
+5    android:versionName="2.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission
+11-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:3:5-108
+12        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+12-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:3:22-78
+13        android:maxSdkVersion="28" />
+13-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:3:79-105
+14
+15    <application
+15-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:4:5-24:19
+16        android:allowBackup="true"
+16-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:7:9-35
+17        android:extractNativeLibs="false"
+18        android:icon="@mipmap/ic_launcher"
+18-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:6:9-43
+19        android:label="Federschrift"
+19-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:5:9-37
+20        android:theme="@style/AppTheme" >
+20-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:8:9-40
+21        <activity
+21-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:9:9-23:20
+22            android:name="de.federschrift.app.MainActivity"
+22-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:10:13-41
+23            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+23-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:12:13-94
+24            android:exported="true"
+24-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:11:13-36
+25            android:windowSoftInputMode="adjustResize" >
+25-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:13:13-55
+26            <intent-filter>
+26-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:14:13-17:29
+27                <action android:name="android.intent.action.MAIN" />
+27-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:15:17-69
+27-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:15:25-66
+28
+29                <category android:name="android.intent.category.LAUNCHER" />
+29-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:16:17-77
+29-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:16:27-74
+30            </intent-filter>
+31            <intent-filter>
+31-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:18:13-22:29
+32                <action android:name="android.intent.action.SEND" />
+32-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:19:17-69
+32-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:19:25-66
+33
+34                <category android:name="android.intent.category.DEFAULT" />
+34-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:20:17-76
+34-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:20:27-73
+35
+36                <data android:mimeType="text/plain" />
+36-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:21:17-55
+36-->C:\Users\jonas\Downloads\Federschrift-Android\app\src\main\AndroidManifest.xml:21:23-52
+37            </intent-filter>
+38        </activity>
+39    </application>
+40
+41</manifest>

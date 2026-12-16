@@ -1,0 +1,4 @@
+#Mon Dec 14 16:29:57 CET 2026
+base.0=C\:\\Users\\jonas\\Downloads\\Federschrift-Android\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex
